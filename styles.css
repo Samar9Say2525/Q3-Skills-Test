@@ -1,0 +1,9 @@
+body{
+    background-color: #80002b;
+}
+
+.container{
+    border: 10px solid aquamarine;
+    background-color: aquamarine;
+    font-family: 'Courier New', Courier, monospace;
+}
